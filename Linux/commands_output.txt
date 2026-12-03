@@ -1,0 +1,61 @@
+===== ls -la ~ =====
+total 80
+drwxr-x--- 9 hpshouryasharma hpshouryasharma 4096 Dec  3 04:55 .
+drwxr-xr-x 3 root            root            4096 Sep 13 17:39 ..
+-rw------- 1 hpshouryasharma hpshouryasharma  782 Dec  3 04:09 .bash_history
+-rw-r--r-- 1 hpshouryasharma hpshouryasharma  220 Sep 13 17:39 .bash_logout
+-rw-r--r-- 1 hpshouryasharma hpshouryasharma 3771 Sep 13 17:39 .bashrc
+drwxr-x--- 4 hpshouryasharma hpshouryasharma 4096 Sep 13 17:43 .cache
+drwxr-x--- 3 hpshouryasharma hpshouryasharma 4096 Sep 13 17:42 .config
+-rw-r--r-- 1 hpshouryasharma hpshouryasharma    1 Nov  5 08:23 .diwali.txt
+-rw-r--r-- 1 hpshouryasharma hpshouryasharma   63 Dec  3 04:55 .gitconfig
+-rw-rw-r-- 1 hpshouryasharma hpshouryasharma    0 Dec  3 03:59 .motd_shown
+-rw-r--r-- 1 hpshouryasharma hpshouryasharma  807 Sep 13 17:39 .profile
+-rw-r--r-- 1 hpshouryasharma hpshouryasharma    0 Oct  8 10:54 .secret.txt
+drwxr-xr-x 8 hpshouryasharma hpshouryasharma 4096 Dec  3 04:09 DeveloperPortfolio
+-rw-r--r-- 1 hpshouryasharma hpshouryasharma   27 Oct 29 08:04 book.txt
+drwxr-xr-x 2 hpshouryasharma hpshouryasharma 4096 Oct 29 08:01 mac
+drwxr-xr-x 2 hpshouryasharma hpshouryasharma 4096 Sep 24 06:22 my_folder
+-rw-r--r-- 1 hpshouryasharma hpshouryasharma    0 Oct  8 10:51 notes.txt
+drwxr-xr-x 3 hpshouryasharma hpshouryasharma 4096 Sep 24 06:22 project
+-rw-r--r-- 1 hpshouryasharma hpshouryasharma    6 Oct  8 10:48 sh1.txt
+-rw-r--r-- 1 hpshouryasharma hpshouryasharma    8 Oct  8 10:44 sh2.txt
+-rw-r--r-- 1 hpshouryasharma hpshouryasharma    8 Oct  8 10:46 sh3.txt
+-rw-r--r-- 1 hpshouryasharma hpshouryasharma   12 Oct  8 10:50 sh4.txt
+-rw-r--r-- 1 hpshouryasharma hpshouryasharma    0 Oct  8 10:53 sh5.txt
+drwxr-xr-x 2 hpshouryasharma hpshouryasharma 4096 Oct  8 10:39 shourya
+===== ps aux | head -10 =====
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.4  24300 15304 ?        Ss   03:59   0:01 /sbin/init
+root           2  0.0  0.0   3180  2208 hvc0     Sl+  03:59   0:00 /init
+root           6  0.1  0.0   4344  2556 hvc0     Sl+  03:59   0:05 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+root          46  0.0  0.4  50396 16824 ?        S<s  03:59   0:00 /usr/lib/systemd/systemd-journald
+systemd+      63  0.0  0.3  22540 14588 ?        Ss   03:59   0:00 /usr/lib/systemd/systemd-resolved
+root          86  0.0  0.3  35120 12168 ?        Ss   03:59   0:01 /usr/lib/systemd/systemd-udevd
+root         123  0.0  0.0   2888  1952 ?        Ss   03:59   0:00 /bin/sh /usr/lib/systemd/scripts/chronyd-starter.sh -n -F 1
+root         128  0.0  0.0   4472  3032 ?        Ss   03:59   0:00 /usr/sbin/cron -f -P
+message+     132  0.0  0.1   8820  5284 ?        Ss   03:59   0:00 @dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+===== df -h =====
+Filesystem      Size  Used Avail Use% Mounted on
+none            1.8G     0  1.8G   0% /usr/lib/modules/6.18.33.2-microsoft-standard-WSL2
+none            1.8G  4.0K  1.8G   1% /mnt/wsl
+drivers         476G  197G  280G  42% /usr/lib/wsl/drivers
+/dev/sdd       1007G  1.4G  955G   1% /
+none            1.8G   40K  1.8G   1% /mnt/wslg
+none            1.8G     0  1.8G   0% /usr/lib/wsl/lib
+rootfs          1.8G  2.8M  1.8G   1% /init
+none            1.8G  524K  1.8G   1% /run
+none            1.8G     0  1.8G   0% /run/lock
+none            1.8G     0  1.8G   0% /run/shm
+none            1.8G  100K  1.8G   1% /mnt/wslg/versions.txt
+none            1.8G  100K  1.8G   1% /mnt/wslg/doc
+C:\             476G  197G  280G  42% /mnt/c
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           1.8G     0  1.8G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           359M   12K  359M   1% /run/user/1000
+===== free -h =====
+               total        used        free      shared  buff/cache   available
+Mem:           3.5Gi       511Mi       2.8Gi       3.5Mi       230Mi       3.0Gi
+Swap:          1.0Gi          0B       1.0Gi
