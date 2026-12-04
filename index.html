@@ -1,0 +1,412 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shourya Sharma | Developer Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: #F7F5EF;
+            color: #252923;
+            font-family: 'DM Sans', sans-serif;
+            line-height: 1.7;
+        }
+
+        .container {
+            width: 88%;
+            max-width: 1120px;
+            margin: auto;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 25px 0;
+            border-bottom: 1px solid #e4e1d8;
+        }
+
+        .logo {
+            font-size: 22px;
+            font-weight: 700;
+            color: #174D3A;
+        }
+
+        nav ul {
+            display: flex;
+            gap: 30px;
+            list-style: none;
+        }
+
+        nav a {
+            color: #555b53;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #174D3A;
+        }
+
+        .hero {
+            padding: 115px 0 100px;
+            max-width: 850px;
+        }
+
+        .eyebrow {
+            color: #174D3A;
+            font-size: 13px;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 22px;
+        }
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(44px, 7vw, 76px);
+            line-height: 1.12;
+            font-weight: 600;
+            margin-bottom: 25px;
+        }
+
+        h1 span {
+            color: #174D3A;
+        }
+
+        .hero p {
+            color: #666b62;
+            font-size: 17px;
+            max-width: 650px;
+        }
+
+        .university {
+            margin-top: 15px;
+            font-size: 14px !important;
+            color: #174D3A !important;
+            font-weight: 600;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 15px;
+            margin-top: 32px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 13px 23px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 14px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .primary {
+            background: #174D3A;
+            color: white;
+        }
+
+        .primary:hover {
+            background: #103729;
+        }
+
+        .secondary {
+            border: 1px solid #174D3A;
+            color: #174D3A;
+        }
+
+        .secondary:hover {
+            background: #e9eee8;
+        }
+
+        section {
+            padding: 75px 0;
+            border-top: 1px solid #e4e1d8;
+        }
+
+        .section-label {
+            color: #174D3A;
+            text-transform: uppercase;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 2px;
+            margin-bottom: 12px;
+        }
+
+        h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 38px;
+            margin-bottom: 25px;
+        }
+
+        .about-text {
+            max-width: 760px;
+            color: #666b62;
+            font-size: 16px;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .skill {
+            border: 1px solid #d9ded5;
+            background: #fff;
+            padding: 10px 17px;
+            border-radius: 4px;
+            font-size: 14px;
+            color: #35443a;
+        }
+
+        .project-card {
+            background: #fff;
+            border: 1px solid #e5e3dc;
+            padding: 32px;
+            max-width: 700px;
+            border-radius: 7px;
+            transition: 0.3s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(37, 41, 35, 0.07);
+        }
+
+        .project-number {
+            color: #9b987f;
+            font-size: 13px;
+            margin-bottom: 12px;
+        }
+
+        .project-card h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 27px;
+            margin-bottom: 12px;
+        }
+
+        .project-card p {
+            color: #666b62;
+            margin-bottom: 20px;
+        }
+
+        .project-link {
+            color: #174D3A;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 14px;
+        }
+
+        .contact-box {
+            background: #174D3A;
+            color: white;
+            padding: 45px;
+            border-radius: 7px;
+        }
+
+        .contact-box h2 {
+            color: white;
+        }
+
+        .contact-box p {
+            color: #d8e3db;
+            margin-bottom: 22px;
+        }
+
+        .contact-links {
+            display: flex;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        .contact-links a {
+            color: white;
+            text-decoration: none;
+            border-bottom: 1px solid #a9c5b2;
+            padding-bottom: 4px;
+        }
+
+        footer {
+            padding: 25px 0;
+            text-align: center;
+            color: #777b72;
+            font-size: 13px;
+        }
+
+        @media (max-width: 650px) {
+            nav {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav ul {
+                gap: 16px;
+            }
+
+            .hero {
+                padding: 75px 0;
+            }
+
+            section {
+                padding: 55px 0;
+            }
+
+            h2 {
+                font-size: 32px;
+            }
+
+            .contact-box {
+                padding: 28px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <nav>
+            <div class="logo">Shourya.</div>
+
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+
+        <header class="hero">
+            <div class="eyebrow">Computer Science • Data Science</div>
+
+            <h1>Building ideas into <span>digital experiences.</span></h1>
+
+            <p>
+                Hi, I'm Shourya Sharma. I am a first-year B.Tech student
+                exploring programming, technology and the world of data.
+            </p>
+
+            <p class="university">
+                K.R. Mangalam University, Gurugram
+                <br>
+                Batch: 2026 – 2030
+            </p>
+
+            <div class="buttons">
+                <a href="#projects" class="btn primary">Explore My Work</a>
+                <a href="#contact" class="btn secondary">Get In Touch</a>
+            </div>
+        </header>
+
+        <section id="about">
+            <div class="section-label">01 / About</div>
+            <h2>A little about me.</h2>
+
+            <p class="about-text">
+                I am pursuing B.Tech in Computer Science and Engineering
+                with a specialization in Data Science at K.R. Mangalam
+                University. I enjoy learning how technology works and
+                building practical projects. Currently, I am strengthening
+                my foundations in Python, Linux, web development and data
+                analytics, while exploring Artificial Intelligence.
+            </p>
+        </section>
+
+        <section id="skills">
+            <div class="section-label">02 / Skills</div>
+            <h2>Tools I work with.</h2>
+
+            <div class="skills">
+                <span class="skill">Python</span>
+                <span class="skill">HTML</span>
+                <span class="skill">CSS</span>
+                <span class="skill">Linux</span>
+                <span class="skill">Bash Scripting</span>
+                <span class="skill">Git</span>
+                <span class="skill">GitHub</span>
+                <span class="skill">Pandas</span>
+                <span class="skill">Matplotlib</span>
+                <span class="skill">REST APIs</span>
+                <span class="skill">JSON</span>
+                <span class="skill">SQL Basics</span>
+            </div>
+        </section>
+
+        <section id="projects">
+            <div class="section-label">03 / Selected Work</div>
+            <h2>Projects & experiments.</h2>
+
+            <div class="project-card">
+                <div class="project-number">PROJECT 01 • 2026</div>
+
+                <h3>DeveloperPortfolio</h3>
+
+                <p>
+                    A personal developer portfolio and academic capstone
+                    project featuring Linux system documentation, Bash
+                    automation scripts, REST API interaction and a
+                    professional career roadmap.
+                </p>
+
+                <a class="project-link"
+                   href="https://github.com/shourya-ds/DeveloperPortfolio"
+                   target="_blank">
+                    View project on GitHub →
+                </a>
+            </div>
+        </section>
+
+        <section id="contact">
+            <div class="contact-box">
+                <div class="section-label" style="color:#c4d8c9;">
+                    04 / Contact
+                </div>
+
+                <h2>Let's connect.</h2>
+
+                <p>
+                    Interested in technology, data and meaningful projects.
+                    Find me on these platforms.
+                </p>
+
+                <div class="contact-links">
+                    <a href="https://github.com/shourya-ds" target="_blank">
+                        GitHub ↗
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/shourya-sharma-22276842a"
+                       target="_blank">
+                        LinkedIn ↗
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            © 2026 Shourya Sharma · Designed with purpose.
+        </footer>
+
+    </div>
+
+</body>
+</html>
