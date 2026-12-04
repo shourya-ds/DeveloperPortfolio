@@ -20,4 +20,4 @@ Welcome to my Developer Portfolio. This repository contains my academic work, Li
 [Visit my GitHub](https://github.com/shourya-ds)
 
 ## LinkedIn
-Add your LinkedIn profile link here.
+https://www.linkedin.com/in/shourya-sharma-22276842a
