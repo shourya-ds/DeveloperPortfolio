@@ -1,0 +1,26 @@
+==================================
+       SYSTEM INFORMATION
+==================================
+Name: Shourya Sharma
+Roll Number: 2601420046
+Date: Fri Dec  4 08:37:34 UTC 2026
+
+---------- CPU DETAILS ----------
+CPU Model:
+Model name:                              AMD Ryzen 5 5600H with Radeon Graphics
+CPU Cores:
+CPU(s):                                  12
+
+---------- MEMORY DETAILS ----------
+Total Memory: 3.5Gi
+Used Memory: 472Mi
+
+---------- TOP 3 PROCESSES ----------
+    PID COMMAND         %CPU
+    905 bash            14.2
+      6 init             1.6
+      1 systemd          0.4
+
+==================================
+Report generated successfully.
+==================================
